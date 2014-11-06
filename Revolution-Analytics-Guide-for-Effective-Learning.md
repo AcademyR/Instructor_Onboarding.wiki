@@ -24,9 +24,9 @@ The RAGEL has identified the defining principles of each approach and listed it 
 #3.0 Learning Principles
 
 ##Active Learning
-```
-"One must learn by doing the thing, for though you think you know it-- you have no certainty until you try." Sophocles, 5th c. B.C.
-```
+
+*"One must learn by doing the thing, for though you think you know it-- you have no certainty until you try." Sophocles, 5th c. B.C.*
+
 Effective learning is supported when students are actively engaged in the learning process at every stage.
 What does it mean to be actively engaged?
 An actively engaged learner is continuously processing the learning content provided in the classroom. There are several ways in which learners may process learning content:
