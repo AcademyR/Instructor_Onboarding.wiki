@@ -30,12 +30,14 @@ The RAGEL has identified the defining principles of each approach and listed it 
 Effective learning is supported when students are actively engaged in the learning process at every stage.
 What does it mean to be actively engaged?
 An actively engaged learner is continuously processing the learning content provided in the classroom. There are several ways in which learners may process learning content:
+
 a. While thinking of responses to questions & quizzes
 b. By trying out problems immediately during the class or immediately after
 c. By reporting or reflecting the experience of problem-solving irrespective of the outcome
 d. By deconstructing examples given in the class
 
 A teacher may encourage the learner to remain active by using a combination of one or more of the following tactics:
+
 a. Asking questions periodically about what’s just been taught
 b. Having learners share experiences about related <things>
 c. Providing, small, topic-specific hands-on activities
