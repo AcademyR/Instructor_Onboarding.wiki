@@ -44,5 +44,8 @@ A teacher may encourage the learner to remain active by using a combination of o
 * Peer dialogues
 
 Example 3.1 – Active Learning
-No amount of lectures or demonstrations can substitute the joy that a learner feels when he/she has generated those amazing visualizations using R and the interactive expression of R commands. Hands on exercises during or after the sessions help the learner gain confidence and mastery on the subject. For example, students may develop an understanding of the ‘Central Limit Theorem’ by constructing various populations and observing the distributions of statistics from samples drawn from these populations.
+No amount of lectures or demonstrations can substitute the joy that a learner feels when he/she has generated those amazing visualizations using R and the interactive expression of R commands. Hands on exercises during or after the sessions help the learner gain confidence and mastery on the subject. 
+
+For example, students may develop an understanding of the ‘Central Limit Theorem’ by constructing various populations and observing the distributions of statistics from samples drawn from these populations.
+
 A popular way to introduce any programming language is to code “Hello world”. This is a method that underscores the need for ‘learning by doing’ and is very relevant to courses in R too.
