@@ -1,3 +1,11 @@
+*Come to the edge,” he said.
+They said, “We are afraid.”
+“Come to the edge,” he said.
+They came.
+He pushed them.
+And they flew.
+APOLLINNAIRE, AS QUOTED BY ELLIOT W. EISNER IN EDUCATIONAL RESEARCHER (SEPTEMBER 1997)*
+
 ##1.1 What is RAGEL about
 This guidebook is for everyone who is a part of the team involved in the creation of a training course library/repository for R. Beginning with the philosophical underpinnings of this initiative, going all the way to the design of learning courses; this guidebook spells it all out.
 
