@@ -60,7 +60,7 @@ For example, students may develop an understanding of the ‘Central Limit Theor
 
 A popular way to introduce any programming language is to code “Hello world”. This is a method that underscores the need for ‘learning by doing’ and is very relevant to courses in R too.
 
-** 3.2 Fun
+## 3.2 Fun
 
 *"Learning should be pleasurable. There is no rule against hard work being fun."  
 Ramsden, P. 1992, Learning to Teach in Higher Education, Routledge, London, p. 102.*
@@ -89,7 +89,7 @@ The references at the end of guidebook have a few books that have a collection o
 
 ## 3.3 Build on Prior Knowledge
 
-*"Effective teaching supports positive transfer by actively identifying the relevant knowledge and strengths that students bring to a learning situation and building on them."   Bransford, J., Brown, A. & Cocking, R. 1999, How People Learn: Brain, Mind, Experience, and School, National Academy Press, Washington, DC, p. 66.*
+*"Effective teaching supports positive transfer by actively identifying the relevant knowledge and strengths that students bring to a learning situation and building on them."     Bransford, J., Brown, A. & Cocking, R. 1999, How People Learn: Brain, Mind, Experience, and School, National Academy Press, Washington, DC, p. 66.*
 
 Learning is more effective when students’ prior experience and knowledge are recognized and built on.
 Nothing can be more frustrating to eager and enthusiastic learners when they are unable to see a connection between new learning and what they already know. Knowledge resides as a network of everything a learner has learned. For example, Newton’s Second Law of Motion is a network of knowledge of acceleration (and that acceleration is a vector quantity) and force, and the procedural and conceptual knowledge of multiplying.
@@ -314,13 +314,13 @@ Feedback can be given in any of the three ways:
 ##4.4 The Learning Design Process
 The principles described in the previous section can be applied using the proposed Learning Design Process. This process provides a structure and sequence in which the planning of instructional activities can be carried out.
 
-The Learning Design Process has 5 phases. All the stakeholders; the Training Partners, the Revolution Analytics Program Manager and the Instructional Design Consultant have roles in each phase. A detailed description of each phase, its deliverables and the associated tools and templates is provided below.
-1. Identify needs & analyze content
-2. Write learning goals & define sequence
-3. Design instructional activities
-4. Develop learning materials
-5. Deliver training
-6. Evalulate learning effectiveness
+The Learning Design Process has 5 phases. All the stakeholders; the Training Partners, the Revolution Analytics Program Manager and the Instructional Design Consultant have roles in each phase. The phases are:
+* Identify needs & analyze content
+* Write learning goals & define sequence
+* Design instructional activities
+* Develop learning materials
+* Deliver training
+* Evalulate learning effectiveness
 
 ## Additional Resources
 * Angelo, T. A. & Cross, P. K., 1993. Classroom Assessment Techniques: A Handbook for College Teachers. 2nd ed. s.l.:Jossey-Bass.
